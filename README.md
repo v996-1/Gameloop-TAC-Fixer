@@ -2,6 +2,8 @@
 
 One-click tuning for **PUBG Mobile on GameLoop 7** (Windows).
 
+**Contact:** [v996 on Discord](https://discord.com/users/939669213814079548)
+
 ## Download
 Get **GameLoopTuner.exe** from the latest release on the
 [Releases page](https://github.com/v996-1/Gameloop-TAC-Fixer/releases/latest).
